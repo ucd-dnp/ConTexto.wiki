@@ -49,7 +49,7 @@ En la siguiente tabla se muestran un par de ejemplos de buenos y malos títulos 
 
 Al seguir estas dos recomendaciones, se tendrá como resultado una descripción detallada y reproducible del problema que ayudará al equipo desarrollador (o, incluso, a otros miembros de la comunidad) a resolver el tema planteado de forma más rápida y sencilla.
 
-### 2.3 Revisa la  descripción antes de publicar
+### 2.3 Revise la descripción antes de publicar
 
 Antes de publicar su *issue*, haga una última lectura y revisión del mismo. Trate de verlo con los ojos de una persona distinta (o, si puede, pídale a alguien más que lo revise) y evalúe si la información presentada es clara, completa y, si aplica, reproducible para poder entender y resolver el tema planteado.
 
