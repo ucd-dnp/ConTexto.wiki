@@ -39,7 +39,7 @@ En la siguiente tabla se muestran un par de ejemplos de buenos y malos títulos 
 | Mal título  | Buen título |
 |------|------|
 | Confusión con *int* y *float*| ¿Por qué al usar variables de tipo float en lugar de int obtengo diferentes resultados, si todas mis entradas son números enteros?|
-| No me deja descargar datos| Error *< nombre del error >* al utilizar la función `cargar_base` para descargar un conjunto de datos del portal de Datos Abiertos|
+| No me deja vectorizar textos| Error *< nombre del error >* al utilizar la función `vectorizar` para generar una representación vectorial de una lista de textos por medio de la técnica BOW|
 
 ### 2.2 Descripción o cuerpo: Realice una descripción detallada del tema de interés
 
