@@ -1,3 +1,5 @@
+:smile: **Bienvenido a la Wiki de ConTexto** :smile:
+---
 En esta sección encontrarás las reglas de juego para colaborar en el mantenimiento y desarrollo de funcionalidades de la librería ConTexto. Esto hará más fácil la interacción entra la Unidad de Cientificos de Datos y la comunidad.
 
 Te invitamos a consultar los siguientes apartados:
