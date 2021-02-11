@@ -1,4 +1,6 @@
 # Enlaces de interés
+:checkered_flag: [Inicio](https://github.com/ucd-dnp/ConTexto/wiki/)
+
 :link: [ConTexto - Pypi](https://pypi.org/project/ConTexto/)
 
 :orange_book: [Documentación](https://ucd-dnp.github.io/ConTexto/)
