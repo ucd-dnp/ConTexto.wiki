@@ -5,11 +5,8 @@ Todos los cambios importantes de esta librería serán documentados en este arch
 ## 0.2.0 (2021-07-13)
 ### Agregado
 - Se agregó función para generar [gráfico de dispersión léxica](https://ucd-dnp.github.io/ConTexto/versiones/master/funciones/exploracion.html#exploracion.graficar_dispersion) en el módulo de [exploración](https://ucd-dnp.github.io/ConTexto/versiones/master/funciones/exploracion.html).
-
 - Se agregó [ejemplo de gráfico de dispersión léxica](https://ucd-dnp.github.io/ConTexto/versiones/master/ejemplos/03_exploracion_y_visualizacion.html#graficos-de-dispersion-lexica) con palabras y bi-gramas a la sección de [ejemplos](https://ucd-dnp.github.io/ConTexto/versiones/master/seccion_ejemplos.html).
-
 - Se agregó compatibilidad para instalación por medio de conda. 
-
 - Se habilitó la librería *ConTexto* para la versión 3.9 de Python.
 
   
