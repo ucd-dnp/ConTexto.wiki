@@ -9,7 +9,7 @@ Un *fork* crea una copia del código oficial del repositorio en GitHub a un repo
 ---
 ## 1. Antes de solicitar cambios
 
-**1.1** Verifique la correcta [instalación](https://ucd-dnp.github.io/ConTexto/seccion_instalacion.html) de ConTexto y de los paquetes adicionales que requiere para su funcionamiento.
+**1.1** Verifique la correcta [instalación](https://ucd-dnp.github.io/ConTexto/versiones/master/seccion_instalacion.html) de ConTexto y de los paquetes adicionales que requiere para su funcionamiento.
 
 **1.2.** Verifique [la documentación](https://ucd-dnp.github.io/ConTexto/)  de la librería para asegurarse de no proponer funcionalidades ya existentes.
 
