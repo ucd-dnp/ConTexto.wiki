@@ -13,6 +13,8 @@ Te invitamos a consultar los siguientes apartados:
 
 :question: [Guía para hacer preguntas de uso, reportar errores y solicitar nuevas características para ConTexto](https://github.com/ucd-dnp/ConTexto/wiki/Gu%C3%ADa-para-hacer-preguntas-de-uso,-reportar-errores-y-solicitar-nuevas-caracter%C3%ADsticas-para-ConTexto)
 
+:memo: [Control de cambios de ConTexto](https://github.com/ucd-dnp/ConTexto/wiki/Changelog)
+
 :hammer: [Guía para hacer contribuciones y pull-request a ConTexto](https://github.com/ucd-dnp/ConTexto/wiki/Gu%C3%ADa-para-hacer-contribuciones-a-la-librer%C3%ADa-ConTexto)
 
 :octocat: [Reglas de comunidad](https://github.com/ucd-dnp/ConTexto/wiki/Reglas-de-comunidad)
